@@ -1,0 +1,22 @@
+{
+  "H": 6,
+  "W": 24,
+  "model": "RandomForest + Platt calibration",
+  "pr_auc": 0.5776080837254628,
+  "pr_auc_std": 0.09969196658842423,
+  "f1": 0.37519178048159396,
+  "f1_std": 0.09952170259291565,
+  "n_folds_used": 5,
+  "random_baseline": 0.20672525792892626,
+  "lift": 2.794,
+  "feature_importance": [
+    {
+      "series": "crash_rate",
+      "total_shap_importance": 0.44499583795370967
+    },
+    {
+      "series": "cross",
+      "total_shap_importance": 0.034587674615405684
+    }
+  ]
+}
