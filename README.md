@@ -233,7 +233,7 @@ python main.py --W 10 --H 2
 python main.py --horizon_sweep
 ```
 
-Results are written to `results/`. The full run takes approximately 2–4 minutes depending on hardware (SHAP evaluation takes most of the time).
+Results are written to `results/`. The full run takes approximately 4-5 minutes depending on hardware (SHAP evaluation takes most of the time).
 
 
 ## Pipeline overview
